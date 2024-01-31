@@ -10,6 +10,8 @@ from routes.user_routes import *
 from flask_login import LoginManager
 from models.user import User
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///database.db'
 app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
